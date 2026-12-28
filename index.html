@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>万宁 5天4晚跨年漫游指南 · 4大1小双酒店联动版</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --sand-bg: #FAF7F2;
+    --sand-soft: #F3EDE3;
+    --card-bg: #FFFFFF;
+    --border-warm: #E9E0D2;
+    --ocean-deep: #0B4F6C;
+    --ocean-mid: #167396;
+    --ocean-light: #E6F3F7;
+    --coral: #DF664B;
+    --coral-soft: #FDF0EC;
+    --amber: #E89B3C;
+    --amber-soft: #FDF5E6;
+    --palm: #266A56;
+    --palm-soft: #EAF4F0;
+    --purple: #6A4C93;
+    --purple-soft: #F3EEF9;
+    --ink: #1B2730;
+    --ink-muted: #5A6B78;
+    --ink-light: #8A99A5;
+    --shadow-sm: 0 2px 10px rgba(15, 45, 65, 0.05);
+    --shadow-md: 0 10px 30px rgba(15, 45, 65, 0.08);
+    --radius-lg: 22px;
+    --radius-md: 16px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--sand-bg);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    background:
+      linear-gradient(120deg, rgba(8, 45, 64, 0.84) 0%, rgba(16, 78, 102, 0.62) 52%, rgba(168, 78, 52, 0.42) 100%),
+      url("./images/hero-wanning.jpg") center 42% / cover no-repeat;
+    color: #fff;
+    padding: 64px 24px 104px;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 82% 24%, rgba(255, 210, 145, 0.32) 0%, transparent 42%),
+      radial-gradient(circle at 18% 80%, rgba(72, 202, 228, 0.22) 0%, transparent 45%);
+    pointer-events: none;
+  }
+  .hero-wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 64px; display: block; }
+  .hero-inner { position: relative; max-width: 1120px; margin: 0 auto; z-index: 2; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px; border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16); backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 13px; font-weight: 500; letter-spacing: 0.04em; margin-bottom: 16px;
+  }
+  .hero-title {
+    font-family: "Noto Serif SC", serif;
+    font-size: clamp(30px, 5vw, 50px);
+    font-weight: 900; line-height: 1.18; letter-spacing: 0.02em;
+    margin-bottom: 12px; text-shadow: 0 4px 24px rgba(0, 20, 35, 0.22);
+  }
+  .hero-sub {
+    font-size: clamp(14.5px, 2vw, 17.5px);
+    color: rgba(255, 255, 255, 0.92); max-width: 780px; margin-bottom: 24px; font-weight: 300;
+  }
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .hero-pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 9px 15px; border-radius: 14px;
+    background: rgba(255, 255, 255, 0.14); backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    font-size: 13px; font-weight: 500;
+  }
+  .hero-pill strong { font-weight: 700; color: #FFE3B3; }
+
+  /* ===== STICKY NAV ===== */
+  .sticky-nav { position: sticky; top: 12px; z-index: 50; max-width: 1120px; margin: -34px auto 28px; padding: 0 16px; }
+  .nav-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(16px);
+    border: 1px solid rgba(233, 224, 210, 0.9); border-radius: 18px;
+    padding: 8px 12px; box-shadow: var(--shadow-md); overflow-x: auto;
+  }
+  .nav-links { display: flex; align-items: center; gap: 4px; white-space: nowrap; }
+  .nav-links a {
+    text-decoration: none; color: var(--ink-muted); font-size: 13.5px; font-weight: 600;
+    padding: 8px 14px; border-radius: 12px; transition: all 0.2s;
+  }
+  .nav-links a:hover, .nav-links a.active { background: var(--ocean-deep); color: #fff; }
+  .nav-actions { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+  .btn-soft {
+    border: 1px solid var(--border-warm); background: var(--sand-bg); color: var(--ink);
+    font-family: inherit; font-size: 12.5px; font-weight: 600;
+    padding: 7px 12px; border-radius: 10px; cursor: pointer; transition: all 0.2s;
+  }
+  .btn-soft:hover { background: var(--ocean-light); border-color: var(--ocean-mid); color: var(--ocean-deep); }
+
+  /* ===== CONTAINER & SECTIONS ===== */
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 20px 80px; }
+  section { margin-bottom: 52px; scroll-margin-top: 86px; }
+  .sec-head { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+  .sec-kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--coral); margin-bottom: 4px; }
+  .sec-title { font-family: "Noto Serif SC", serif; font-size: clamp(22px, 3vw, 28px); font-weight: 700; color: var(--ink); }
+  .sec-desc { font-size: 14px; color: var(--ink-muted); }
+
+  /* ===== BENTO OVERVIEW ===== */
+  .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+  .card {
+    background: var(--card-bg); border: 1px solid var(--border-warm);
+    border-radius: var(--radius-lg); padding: 20px 22px;
+    box-shadow: var(--shadow-sm); transition: box-shadow 0.2s;
+  }
+  .card:hover { box-shadow: var(--shadow-md); }
+  .span-4 { grid-column: span 4; }
+  .span-6 { grid-column: span 6; }
+  .span-7 { grid-column: span 7; }
+  .span-5 { grid-column: span 5; }
+  .span-12 { grid-column: span 12; }
+
+  .member-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 8px; margin-bottom: 12px;
+  }
+  .badge-zz { background: var(--palm-soft); color: var(--palm); }
+  .badge-hz { background: var(--ocean-light); color: var(--ocean-deep); }
+  .badge-fam { background: var(--coral-soft); color: var(--coral); }
+
+  .member-title { font-size: 17px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+  .member-line {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    padding: 9px 12px; border-radius: 11px; background: var(--sand-bg);
+    font-size: 13px; margin-bottom: 8px;
+  }
+  .member-line strong { color: var(--ink); }
+  .member-foot {
+    font-size: 12.5px; color: var(--ink-muted); padding-top: 8px;
+    border-top: 1px dashed var(--border-warm); margin-top: 4px;
+  }
+
+  .hotel-box {
+    background: var(--sand-bg); border: 1px solid #EAE1D3; border-radius: 14px;
+    padding: 14px 16px; margin-bottom: 10px;
+  }
+  .hotel-box:last-child { margin-bottom: 0; }
+  .hb-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .hb-name { font-family: "Noto Serif SC", serif; font-size: 16.5px; font-weight: 700; color: var(--ink); }
+  .hb-desc { font-size: 12.8px; color: var(--ink-muted); }
+
+  .tag {
+    display: inline-flex; align-items: center; gap: 5px;
+    font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 8px;
+    background: var(--sand-bg); color: var(--ink); border: 1px solid var(--border-warm);
+  }
+  .tag-ocean { background: var(--ocean-light); color: var(--ocean-deep); border-color: #CCE5EE; }
+  .tag-coral { background: var(--coral-soft); color: var(--coral); border-color: #F6D5CC; }
+  .tag-palm { background: var(--palm-soft); color: var(--palm); border-color: #CBE5DB; }
+  .tag-amber { background: var(--amber-soft); color: #A66511; border-color: #F2DFC0; }
+  .tag-purple { background: var(--purple-soft); color: var(--purple); border-color: #DFD2F0; }
+
+  .strategy-strip {
+    background: linear-gradient(135deg, #FFF7EC 0%, #F2F9FB 100%);
+    border: 1px solid #EBDAC2; border-radius: var(--radius-md);
+    padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
+  }
+  .ss-item { flex: 1; min-width: 220px; font-size: 13px; color: var(--ink-muted); }
+  .ss-item strong { color: var(--ink); display: block; font-size: 13.5px; margin-bottom: 2px; }
+
+  /* ===== CHECKLIST ===== */
+  .checklist-wrap {
+    background: var(--card-bg); border: 1px solid var(--border-warm);
+    border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-sm);
+  }
+  .progress-row { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+  .progress-track { flex: 1; height: 10px; background: var(--sand-soft); border-radius: 999px; overflow: hidden; }
+  .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--ocean-mid), var(--palm)); border-radius: 999px; transition: width 0.35s ease; }
+  .progress-text { font-size: 13.5px; font-weight: 700; color: var(--ocean-deep); white-space: nowrap; }
+  .check-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .check-item {
+    display: flex; align-items: flex-start; gap: 12px; padding: 14px 16px;
+    border-radius: 14px; background: var(--sand-bg); border: 1px solid transparent;
+    cursor: pointer; transition: all 0.2s; user-select: none;
+  }
+  .check-item:hover { border-color: var(--ocean-mid); background: #fff; }
+  .check-item.done { background: var(--palm-soft); border-color: #CBE5DB; opacity: 0.85; }
+  .check-box {
+    width: 22px; height: 22px; flex-shrink: 0; border-radius: 7px;
+    border: 2px solid #C2B8A8; background: #fff; display: grid; place-items: center;
+    margin-top: 2px; transition: all 0.2s; font-size: 13px; color: transparent;
+  }
+  .check-item.done .check-box { background: var(--palm); border-color: var(--palm); color: #fff; }
+  .check-title { font-size: 14px; font-weight: 700; color: var(--ink); }
+  .check-item.done .check-title { text-decoration: line-through; color: var(--palm); }
+  .check-desc { font-size: 12.5px; color: var(--ink-muted); margin-top: 2px; }
+
+  /* ===== MAP & TRANSPORT ===== */
+  .map-layout { display: grid; grid-template-columns: 1.05fr 1.25fr; gap: 18px; align-items: stretch; }
+  .map-card {
+    background: linear-gradient(180deg, #E8F5F9 0%, #F7F3EA 100%);
+    border: 1px solid #D4E6ED; border-radius: var(--radius-lg); padding: 20px;
+    display: flex; flex-direction: column;
+  }
+  .map-filter, .matrix-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .pill-btn {
+    border: 1px solid var(--border-warm); background: #fff; color: var(--ink-muted);
+    font-family: inherit; font-size: 12px; font-weight: 600;
+    padding: 6px 12px; border-radius: 999px; cursor: pointer; transition: all 0.2s;
+  }
+  .pill-btn:hover { border-color: var(--ocean-mid); color: var(--ocean-deep); }
+  .pill-btn.active { background: var(--ocean-deep); color: #fff; border-color: var(--ocean-deep); }
+  .svg-map-wrap { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 410px; }
+  .svg-map-wrap svg { width: 100%; height: auto; max-height: 460px; }
+  .route-path { fill: none; stroke-linecap: round; }
+
+  .matrix-card {
+    background: var(--card-bg); border: 1px solid var(--border-warm);
+    border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow-sm);
+    display: flex; flex-direction: column;
+  }
+  .matrix-list { display: grid; gap: 10px; }
+  .route-row {
+    display: grid; grid-template-columns: 1.4fr auto; gap: 10px; align-items: center;
+    padding: 12px 14px; border-radius: 14px; background: var(--sand-bg); border: 1px solid #EFE7DA;
+  }
+  .rr-title { font-size: 13.5px; font-weight: 700; color: var(--ink); }
+  .rr-note { font-size: 12px; color: var(--ink-muted); margin-top: 2px; }
+  .rr-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; }
+  .rr-mode {
+    display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700;
+    padding: 3px 9px; border-radius: 8px; background: #fff; color: var(--ocean-deep);
+    border: 1px solid #D5E5EC; white-space: nowrap;
+  }
+  .rr-nums { font-size: 12px; font-weight: 600; color: var(--coral); white-space: nowrap; }
+
+  /* ===== DAY TIMELINE ===== */
+  .day-controls { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+  .day-tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+  .day-tab {
+    border: 1px solid var(--border-warm); background: #fff; border-radius: 14px;
+    padding: 10px 16px; text-align: left; cursor: pointer; font-family: inherit;
+    transition: all 0.2s; min-width: 132px;
+  }
+  .day-tab:hover { border-color: var(--ocean-mid); transform: translateY(-1px); }
+  .day-tab.active { background: var(--ocean-deep); border-color: var(--ocean-deep); color: #fff; box-shadow: 0 8px 20px rgba(11, 79, 108, 0.24); }
+  .dt-num { font-size: 11px; font-weight: 700; opacity: 0.78; letter-spacing: 0.05em; }
+  .dt-name { font-size: 14px; font-weight: 700; margin-top: 2px; }
+
+  .day-panel { display: none; animation: fadeIn 0.3s ease; }
+  .day-panel.active, .show-all-days .day-panel { display: block; }
+  .show-all-days .day-panel { margin-bottom: 36px; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+  .day-banner {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(120deg, #0E4D69, #1A7A97); color: #fff;
+    border-radius: var(--radius-lg); padding: 24px 26px; margin-bottom: 18px;
+    display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 14px;
+    min-height: 196px;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+  }
+  .day-banner:hover { transform: translateY(-2px); }
+  .day-banner::after {
+    content: "🔍 点击查看大图";
+    position: absolute; top: 14px; right: 16px;
+    font-size: 11.5px; font-weight: 600; color: rgba(255,255,255,0.88);
+    background: rgba(0,0,0,0.34); backdrop-filter: blur(8px);
+    padding: 4px 10px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.22);
+  }
+  .day-banner.d1-bg {
+    background:
+      linear-gradient(180deg, rgba(9, 36, 46, 0.22) 0%, rgba(9, 40, 52, 0.84) 100%),
+      url("./images/day1-pasture.jpg") center 48% / cover no-repeat;
+  }
+  .day-banner.nye {
+    background:
+      linear-gradient(180deg, rgba(12, 22, 42, 0.20) 0%, rgba(15, 25, 48, 0.86) 100%),
+      url("./images/day2-fireworks.jpg") center 45% / cover no-repeat;
+  }
+  .day-banner.palm {
+    background:
+      linear-gradient(180deg, rgba(16, 54, 46, 0.22) 0%, rgba(16, 56, 48, 0.84) 100%),
+      url("./images/day3-shimei.jpg") center 50% / cover no-repeat;
+  }
+  .day-banner.surf {
+    background:
+      linear-gradient(180deg, rgba(10, 52, 68, 0.22) 0%, rgba(12, 54, 70, 0.84) 100%),
+      url("./images/day4-riyue.jpg") center 50% / cover no-repeat;
+  }
+  .day-banner.chill {
+    background:
+      linear-gradient(180deg, rgba(14, 46, 62, 0.24) 0%, rgba(14, 46, 62, 0.85) 100%),
+      url("./images/hero-wanning.jpg") center 42% / cover no-repeat;
+  }
+
+  /* Editorial Photo Banner & Lightbox */
+  .food-hero {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    margin-bottom: 18px;
+    height: 230px;
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+  }
+  .food-hero img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    transition: transform 0.5s ease;
+  }
+  .food-hero:hover img { transform: scale(1.03); }
+  .food-hero-cap {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 35%, rgba(20, 26, 30, 0.82) 100%);
+    display: flex; align-items: flex-end; justify-content: space-between;
+    padding: 18px 22px; color: #fff; gap: 12px; flex-wrap: wrap;
+  }
+  .fhc-title { font-family: "Noto Serif SC", serif; font-size: 18px; font-weight: 700; }
+  .fhc-sub { font-size: 12.5px; opacity: 0.9; }
+
+  .gallery-strip {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .g-thumb {
+    position: relative; border-radius: 14px; overflow: hidden; height: 112px;
+    cursor: pointer; box-shadow: var(--shadow-sm); border: 1px solid var(--border-warm);
+  }
+  .g-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+  .g-thumb:hover img { transform: scale(1.06); }
+  .g-thumb span {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 16px 8px 6px;
+    background: linear-gradient(transparent, rgba(10, 24, 32, 0.78));
+    color: #fff; font-size: 11.5px; font-weight: 700; text-align: center;
+  }
+
+  .lightbox {
+    position: fixed; inset: 0; z-index: 200;
+    background: rgba(10, 18, 26, 0.88); backdrop-filter: blur(8px);
+    display: none; align-items: center; justify-content: center; flex-direction: column;
+    padding: 20px; cursor: zoom-out;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: min(94vw, 1100px); max-height: 82vh; border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
+  .lightbox-cap { color: rgba(255,255,255,0.92); font-size: 14px; font-weight: 600; margin-top: 12px; text-align: center; }
+  .db-date { font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; opacity: 0.85; }
+  .db-title { font-family: "Noto Serif SC", serif; font-size: 23px; font-weight: 700; margin: 4px 0; }
+  .db-strategy { font-size: 13.5px; opacity: 0.92; max-width: 700px; }
+  .db-route-chip {
+    background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(8px); padding: 10px 14px; border-radius: 14px; font-size: 12.5px; font-weight: 600;
+  }
+
+  .timeline { position: relative; padding-left: 28px; display: grid; gap: 14px; }
+  .timeline::before {
+    content: ""; position: absolute; left: 9px; top: 12px; bottom: 12px; width: 2px;
+    background: linear-gradient(180deg, var(--ocean-mid), var(--border-warm));
+  }
+  .tl-item {
+    position: relative; background: var(--card-bg); border: 1px solid var(--border-warm);
+    border-radius: var(--radius-md); padding: 16px 20px; box-shadow: var(--shadow-sm);
+  }
+  .tl-item.highlight { border-color: #F0C4B8; background: linear-gradient(135deg, #FFFFFF 0%, #FFF9F6 100%); }
+  .tl-dot {
+    position: absolute; left: -25px; top: 20px; width: 14px; height: 14px; border-radius: 50%;
+    background: #fff; border: 3px solid var(--ocean-mid); box-shadow: 0 0 0 4px var(--sand-bg);
+  }
+  .tl-item.highlight .tl-dot { border-color: var(--coral); }
+  .tl-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+  .tl-time {
+    display: inline-flex; align-items: center; font-size: 12.5px; font-weight: 800;
+    color: var(--ocean-deep); background: var(--ocean-light); padding: 3px 10px; border-radius: 8px;
+  }
+  .tl-item.highlight .tl-time { background: var(--coral-soft); color: var(--coral); }
+
+  .transit-pill {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600;
+    color: var(--palm); background: var(--palm-soft); border: 1px solid #CBE5DB;
+    padding: 4px 11px; border-radius: 999px;
+  }
+  .transit-pill.car { color: var(--ocean-deep); background: var(--ocean-light); border-color: #C7E3EE; }
+  .transit-pill.walk { color: #8A5A12; background: var(--amber-soft); border-color: #F2DFC0; }
+  .transit-pill.van { color: var(--purple); background: var(--purple-soft); border-color: #DFD2F0; }
+
+  .tl-title { font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+  .tl-body { font-size: 13.5px; color: var(--ink-muted); }
+  .tl-body strong { color: var(--ink); }
+  .tl-tip {
+    margin-top: 8px; padding: 9px 12px; border-radius: 10px;
+    background: var(--sand-bg); font-size: 12.5px; color: var(--ink-muted);
+  }
+
+  .split-tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+  .track-box {
+    background: var(--card-bg); border: 1px solid var(--border-warm);
+    border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow-sm);
+  }
+  .track-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px dashed var(--border-warm);
+  }
+  .track-title { font-size: 16px; font-weight: 800; color: var(--ink); }
+
+  /* NYE Grid */
+  .nye-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 12px; }
+  .nye-opt { background: #fff; border: 1px solid #EFE4D6; border-radius: 12px; padding: 12px 14px; transition: border-color 0.2s, transform 0.2s; }
+  .nye-opt:hover { border-color: var(--coral); transform: translateY(-1px); }
+  .nye-opt-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 4px; }
+  .nye-opt-name { font-size: 14px; font-weight: 800; color: var(--ink); }
+  .nye-opt-tag { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: var(--coral-soft); color: var(--coral); white-space: nowrap; }
+  .nye-opt-tag.alt { background: var(--ocean-light); color: var(--ocean-deep); }
+  .nye-opt-tag.kid { background: var(--palm-soft); color: var(--palm); }
+  .nye-opt-desc { font-size: 12.5px; color: var(--ink-muted); line-height: 1.5; }
+
+  /* Traffic Toggle */
+  .traffic-toggle { display: inline-flex; background: var(--sand-soft); padding: 4px; border-radius: 12px; gap: 4px; margin-bottom: 12px; }
+  .tt-btn {
+    border: none; background: transparent; padding: 7px 14px; border-radius: 9px;
+    font-family: inherit; font-size: 12.5px; font-weight: 700; color: var(--ink-muted); cursor: pointer; transition: all 0.2s;
+  }
+  .tt-btn.active { background: #fff; color: var(--ocean-deep); box-shadow: var(--shadow-sm); }
+  .tt-btn.jam.active { background: var(--coral); color: #fff; }
+  .plan-box { padding: 14px 16px; border-radius: 14px; background: var(--sand-bg); border: 1px solid var(--border-warm); font-size: 13.5px; }
+  .plan-box.jam-mode { background: #FFF5F3; border-color: #F5CBC2; }
+  .plan-box.live-mode { background: var(--palm-soft); border-color: #CBE5DB; }
+  .step-chain { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; font-size: 12.5px; font-weight: 600; }
+  .sc-node { background: #fff; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border-warm); }
+  .sc-arrow { color: var(--coral); font-weight: 800; }
+
+  /* ===== FOOD GRID ===== */
+  .food-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .food-card {
+    background: var(--card-bg); border: 1px solid var(--border-warm); border-radius: var(--radius-md);
+    padding: 18px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .food-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .food-area { font-size: 11.5px; font-weight: 700; color: var(--ocean-mid); letter-spacing: 0.04em; margin-bottom: 6px; }
+  .food-name { font-size: 16px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+  .food-desc { font-size: 13px; color: var(--ink-muted); margin-bottom: 12px; }
+  .food-foot { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 10px; border-top: 1px dashed var(--border-warm); font-size: 11.5px; }
+
+  footer { text-align: center; padding: 28px 20px 44px; color: var(--ink-light); font-size: 13px; border-top: 1px solid var(--border-warm); }
+
+  @media (max-width: 960px) {
+    .span-4, .span-6, .span-7, .span-5 { grid-column: span 12; }
+    .map-layout, .split-tracks, .check-grid { grid-template-columns: 1fr; }
+    .food-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .hero { padding: 44px 18px 84px; }
+    .container { padding: 0 14px 60px; }
+    .food-grid, .nye-grid { grid-template-columns: 1fr; }
+    .gallery-strip { grid-template-columns: repeat(2, 1fr); }
+    .food-hero { height: 180px; }
+    .day-banner { min-height: 170px; padding-top: 42px; }
+    .route-row { grid-template-columns: 1fr; }
+    .rr-meta { align-items: flex-start; text-align: left; flex-direction: row; flex-wrap: wrap; }
+    .nav-actions { display: none; }
+  }
+  @media print {
+    .sticky-nav, .day-controls, .traffic-toggle, .map-filter, .matrix-tabs { display: none !important; }
+    .day-panel { display: block !important; page-break-inside: avoid; margin-bottom: 24px; }
+    body { background: #fff; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">🌴 WANNING NEW YEAR ESCAPE · 4大1小 · 2026.12.30 – 2027.01.03</div>
+    <h1 class="hero-title">万宁五日跨年漫游指南</h1>
+    <p class="hero-sub">神州半岛沙滩跨年 × 石梅湾慢躺挖沙 × 兴隆错峰寻味 × 日月湾错峰玩海。清晰标注从「夏至半岛・星墅」与「神州半岛喜来登」出发的每一段距离、交通与汇合时间，方便 5 人共同查看。</p>
+    <div class="hero-pills">
+      <div class="hero-pill">👨‍👩‍👧‍👦 <strong>4大1小</strong> 5人同行</div>
+      <div class="hero-pill">🏨 <strong>夏至半岛・星墅</strong> &amp; <strong>神州半岛喜来登</strong></div>
+      <div class="hero-pill">🚗 <strong>租5座车 / 普通网约车</strong> 灵活出行</div>
+      <div class="hero-pill">🌿 郑州朋友 1.3 赴 <strong>万福家园旅居</strong></div>
+      <div class="hero-pill">🌤️ <strong>16℃ – 24℃</strong> 暖冬海风</div>
+    </div>
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,32 C260,78 520,0 820,38 C1100,72 1300,18 1440,36 L1440,70 L0,70 Z" fill="#FAF7F2"/>
+  </svg>
+</header>
+
+<!-- ===== STICKY NAV ===== -->
+<nav class="sticky-nav">
+  <div class="nav-bar">
+    <div class="nav-links">
+      <a href="#overview" class="active">总览</a>
+      <a href="#checklist">行前清单</a>
+      <a href="#transport">动线与距离</a>
+      <a href="#itinerary">每日行程</a>
+      <a href="#food">美食雷达</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-soft" id="toggleAllDaysBtn">📋 展开全部天数</button>
+      <button class="btn-soft" onclick="window.print()">🖨️ 打印 / 存PDF</button>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+
+  <!-- ===== SECTION 1: OVERVIEW ===== -->
+  <section id="overview">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">01 · GROUP &amp; LOGISTICS OVERVIEW</div>
+        <h2 class="sec-title">5人行程分工、双酒店联动与穿搭</h2>
+      </div>
+      <span class="sec-desc">根据最新旅居与亲子家庭同行情况重新规划</span>
+    </div>
+
+    <div class="bento-grid">
+      <!-- Member 1: Zhengzhou Girl -->
+      <div class="card span-4">
+        <span class="member-badge badge-zz">🌿 郑州朋友（1人 · 后续旅居）</span>
+        <div class="member-title">先遣抵达 → 1.3 迁居万福家园</div>
+        <div class="member-line"><span>去程 12.30</span><strong>10:55 郑州 → 14:10 博鳌</strong></div>
+        <div class="member-line"><span>12.30–1.3 住</span><strong>夏至半岛・星墅</strong></div>
+        <div class="member-line"><span>1.3 后续</span><strong style="color:var(--palm);">不返程！赴万宁市万福家园</strong></div>
+        <div class="member-foot">1.3 下午悠闲打车 25–35 分钟（20–25 km）直达万福家园开启慢生活。</div>
+      </div>
+
+      <!-- Member 2: Hangzhou Friend -->
+      <div class="card span-4">
+        <span class="member-badge badge-hz">✈️ 杭州朋友（1人 · 住星墅）</span>
+        <div class="member-title">晚到晚飞 · 住夏至半岛・星墅</div>
+        <div class="member-line"><span>去程 12.30</span><strong>17:55 杭州 → 21:00 博鳌</strong></div>
+        <div class="member-line"><span>12.30–1.3 住</span><strong>夏至半岛・星墅（连住 4 晚）</strong></div>
+        <div class="member-line"><span>返程 1.3</span><strong>21:50 博鳌 → 杭州</strong></div>
+        <div class="member-foot">1.3 上午行李可顺路寄存喜来登（或星墅），傍晚约普通网约车直奔机场即可！</div>
+      </div>
+
+      <!-- Member 3: Hangzhou Family -->
+      <div class="card span-4">
+        <span class="member-badge badge-fam">👨‍👩‍👧 杭州一家三口（父母+1娃）</span>
+        <div class="member-title">住喜来登沙滩主场 · 亲子松弛</div>
+        <div class="member-line"><span>12.30 晚</span><strong>杭州抵博鳌（提前约普通网约车）</strong></div>
+        <div class="member-line"><span>12.30–1.3 住</span><strong>神州半岛喜来登度假酒店</strong></div>
+        <div class="member-line"><span>返程 1.3</span><strong>傍晚赴博鳌机场返杭</strong></div>
+        <div class="member-foot">推门即沙滩、儿童泳池与科罗娜日落吧，跨年夜娃困了走 2 分钟即回房！</div>
+      </div>
+
+      <!-- Weather & Kid Tips (Clean Full-Width Card) -->
+      <div class="card span-12" style="background:linear-gradient(135deg,#FFFFFF 0%,#F4FAFC 100%);">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:12px;">
+          <div>
+            <span style="font-size:12px;font-weight:700;color:var(--ocean-mid);">🌤️ 16℃–24℃ 暖冬亲子穿搭与带娃贴士</span>
+          </div>
+          <div style="display:flex;align-items:baseline;gap:8px;">
+            <span style="font-size:26px;font-weight:800;color:var(--ocean-deep);line-height:1;">16°–24°</span>
+            <span style="font-size:13px;color:var(--coral);font-weight:700;">温差大 · 海风硬</span>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;font-size:13px;color:var(--ink-muted);">
+          <div style="background:rgba(255,255,255,0.75);padding:11px 14px;border-radius:12px;border:1px solid #E2EEF2;">☀️ <strong>白天晴天</strong>：大人短袖/薄长袖+防晒；娃多备 2 套易换干衣+防风马甲。</div>
+          <div style="background:rgba(255,255,255,0.75);padding:11px 14px;border-radius:12px;border:1px solid #E2EEF2;">🌙 <strong>傍晚/跨年夜</strong>：海边降温快风硬，<strong>大人小孩都必带防风厚外套</strong>。</div>
+          <div style="background:rgba(255,255,255,0.75);padding:11px 14px;border-radius:12px;border:1px solid #E2EEF2;">🏄 <strong>玩水注意</strong>：1 月海水 22–25℃，下水穿长袖湿衣；日月湾浪大，小娃在浅滩挖沙更安全。</div>
+        </div>
+      </div>
+
+      <!-- Visual Postcard Strip -->
+      <div class="span-12">
+        <div class="gallery-strip">
+          <div class="g-thumb" data-img="./images/hero-wanning.jpg" data-cap="神州半岛灯塔 · 橘子海日落">
+            <img src="./images/hero-wanning.jpg" alt="神州半岛灯塔日落" loading="lazy" />
+            <span>🏮 神州灯塔日落</span>
+          </div>
+          <div class="g-thumb" data-img="./images/day1-pasture.jpg" data-cap="礼纪镇桥海牧场 · 湿地草甸水牛">
+            <img src="./images/day1-pasture.jpg" alt="桥海牧场" loading="lazy" />
+            <span>🐄 桥海牧场草甸</span>
+          </div>
+          <div class="g-thumb" data-img="./images/day2-fireworks.jpg" data-cap="12.31 神州半岛沙滩 · 跨年乐队与零点烟花">
+            <img src="./images/day2-fireworks.jpg" alt="神州半岛跨年烟花" loading="lazy" />
+            <span>🎆 半岛跨年烟花</span>
+          </div>
+          <div class="g-thumb" data-img="./images/day3-shimei.jpg" data-cap="1.1 石梅湾 · 吊床咖啡、青皮林与凤凰九里书屋">
+            <img src="./images/day3-shimei.jpg" alt="石梅湾吊床与书屋" loading="lazy" />
+            <span>📚 石梅湾慢躺</span>
+          </div>
+          <div class="g-thumb" data-img="./images/day4-riyue.jpg" data-cap="1.2 日月湾 · 椰林公路与冬日冲浪">
+            <img src="./images/day4-riyue.jpg" alt="日月湾冲浪海岸" loading="lazy" />
+            <span>🏄 日月湾冲浪</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: CHECKLIST ===== -->
+  <section id="checklist">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">02 · PRE-TRIP ACTION PLAN</div>
+        <h2 class="sec-title">出发前 48 小时必办清单（可勾选）</h2>
+      </div>
+      <span class="sec-desc">12.28–12.29 抓紧锁定，勾选状态自动保存</span>
+    </div>
+
+    <div class="checklist-wrap">
+      <div class="progress-row">
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <div class="progress-text" id="progressText">已完成 0 / 6</div>
+      </div>
+      <div class="check-grid" id="checkGrid">
+        <div class="check-item" data-id="v2_c1">
+          <div class="check-box">✓</div>
+          <div>
+            <div class="check-title">安排接机 &amp; 跨湾用车（租 5 座车或约网约车）</div>
+            <div class="check-desc">12.30 接机务必提前在平台预约普通网约车（尤其 21:00 晚班机勿临时叫车）；1.1 / 1.2 跨湾可租 1 辆普通 5 座车自驾，或提前约网约车。</div>
+          </div>
+        </div>
+        <div class="check-item" data-id="v2_c2">
+          <div class="check-box">✓</div>
+          <div>
+            <div class="check-title">联系星墅管家 &amp; 喜来登礼宾部</div>
+            <div class="check-desc">星墅：约 12.30 电瓶车、报备晚到、确认 1.3 寄行李；喜来登：问 12.31 沙滩跨年乐队烟花时间及儿童设施开放时间。</div>
+          </div>
+        </div>
+        <div class="check-item" data-id="v2_c3">
+          <div class="check-box">✓</div>
+          <div>
+            <div class="check-title">预订 5 人大桌：跨年晚餐 &amp; 雷公马</div>
+            <div class="check-desc">12.31 晚提前订 <strong>栖野牧场烤鸡店</strong>（留鸡订 5 人桌）或 <strong>十八鲜生 / 破店虾烤 / 岛上椰林</strong>；1.2 提前确认雷公马 5 人座。</div>
+          </div>
+        </div>
+        <div class="check-item" data-id="v2_c4">
+          <div class="check-box">✓</div>
+          <div>
+            <div class="check-title">预约玩水 / 旅拍档期（含亲子咨询）</div>
+            <div class="check-desc">神州半岛桨板（12.31）、日月湾 HLM・马丁甜心小巷（1.2 桨板/冲浪/旅拍，问亲子桨板及冬季长袖湿衣）。</div>
+          </div>
+        </div>
+        <div class="check-item" data-id="v2_c5">
+          <div class="check-box">✓</div>
+          <div>
+            <div class="check-title">12306 买好 1.3「万宁站 → 博鳌站」兜底票</div>
+            <div class="check-desc">神州站→博鳌站最晚仅 14:57（K7124）太早！杭州 4 人改买 <strong>18:16–18:30 万宁站 → 博鳌站</strong>（仅 14 分钟）兜底，16:30 看高速不堵再退票！</div>
+          </div>
+        </div>
+        <div class="check-item" data-id="v2_c6">
+          <div class="check-box">✓</div>
+          <div>
+            <div class="check-title">打包核对（含带娃与旅居物品）</div>
+            <div class="check-desc">全家防风厚外套、泳衣+干衣、娃的挖沙工具/薄毯/常备药、满电充电宝；郑州朋友提前打包好去万福家园的旅居随身物。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: MAP & MATRIX ===== -->
+  <section id="transport">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">03 · COASTAL MAP &amp; TRANSIT MATRIX</div>
+        <h2 class="sec-title">万宁双酒店空间动线与点对点距离用时</h2>
+      </div>
+      <span class="sec-desc">已加入「喜来登度假酒店」与「万宁市万福家园（旅居）」节点</span>
+    </div>
+
+    <div class="map-layout">
+      <div class="map-card">
+        <div class="map-filter" id="mapFilter">
+          <button class="pill-btn active" data-route="all">全部动线</button>
+          <button class="pill-btn" data-route="hub">机场/动车/万福家园</button>
+          <button class="pill-btn" data-route="d12">双酒店联动</button>
+          <button class="pill-btn" data-route="d3">D3 石梅湾+兴隆</button>
+          <button class="pill-btn" data-route="d4">D4 日月湾</button>
+        </div>
+        <div class="svg-map-wrap">
+          <svg viewBox="0 0 460 480" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#C9E9F4"/>
+                <stop offset="100%" stop-color="#8FD0E6"/>
+              </linearGradient>
+              <linearGradient id="landGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#F7F1E3"/>
+                <stop offset="100%" stop-color="#EDE4D2"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="460" height="480" rx="18" fill="url(#seaGrad)"/>
+            <path d="M335 88 Q355 82 375 88 T415 88" stroke="#fff" stroke-width="2" fill="none" opacity="0.55"/>
+            <path d="M360 265 Q380 259 400 265 T440 265" stroke="#fff" stroke-width="2" fill="none" opacity="0.55"/>
+            <path d="M310 395 Q330 389 350 395 T390 395" stroke="#fff" stroke-width="2" fill="none" opacity="0.55"/>
+            <text x="380" y="138" fill="#186E8C" font-size="12" font-weight="700" opacity="0.55" letter-spacing="3">南 海</text>
+
+            <!-- Coastline -->
+            <path d="M0,0 L295,0 C290,55 312,95 294,148 C282,182 345,194 358,218 C366,232 325,256 288,270 C270,277 296,310 278,342 C260,374 288,406 252,442 L232,480 L0,480 Z" fill="url(#landGrad)" stroke="#DFD5C2" stroke-width="2"/>
+
+            <!-- Hub + Wanfu Jiayuan Routes -->
+            <g class="route-group" data-group="hub">
+              <path class="route-path" d="M250,40 C230,96 208,142 214,196" stroke="#DF664B" stroke-width="3" stroke-dasharray="7 5"/>
+              <path class="route-path" d="M168,66 C152,88 136,112 132,140" stroke="#8B2E2E" stroke-width="3.2"/>
+              <path class="route-path" d="M250,40 L168,66" stroke="#8B2E2E" stroke-width="2.2" stroke-dasharray="4 3"/>
+              <!-- To Wanfu Jiayuan & Wanning Station -->
+              <path class="route-path" d="M214,196 C175,180 150,164 132,140" stroke="#266A56" stroke-width="3" stroke-dasharray="6 4"/>
+              <path class="route-path" d="M132,140 L94,112" stroke="#266A56" stroke-width="2.4"/>
+              <rect x="226" y="96" width="112" height="21" rx="10" fill="#fff" stroke="#F0C4B8"/>
+              <text x="282" y="110" text-anchor="middle" font-size="10" font-weight="700" fill="#DF664B">🚗 50-55km · 55分</text>
+              <rect x="136" y="88" width="96" height="20" rx="10" fill="#FCECEC" stroke="#F5CBCB"/>
+              <text x="184" y="101" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8B2E2E">🚄 18:16 · 14分</text>
+              <rect x="14" y="164" width="118" height="21" rx="10" fill="#EAF4F0" stroke="#BDE0D3"/>
+              <text x="73" y="178" text-anchor="middle" font-size="10" font-weight="700" fill="#266A56">🚗 20-25km · 30分</text>
+            </g>
+
+            <!-- D1/D2 Dual Hotels -->
+            <g class="route-group" data-group="d12">
+              <path class="route-path" d="M214,196 C255,196 290,206 328,218" stroke="#0B4F6C" stroke-width="4"/>
+              <rect x="242" y="170" width="118" height="21" rx="10" fill="#E6F3F7" stroke="#B7DCE8"/>
+              <text x="301" y="184" text-anchor="middle" font-size="10" font-weight="700" fill="#0B4F6C">🛵 5-7km · 10-15分</text>
+            </g>
+
+            <!-- D3 Shimei + Xinglong -->
+            <g class="route-group" data-group="d3">
+              <path class="route-path" d="M328,218 C295,256 276,286 264,322" stroke="#266A56" stroke-width="3.2"/>
+              <path class="route-path" d="M264,322 C218,336 172,332 128,308" stroke="#266A56" stroke-width="3.2"/>
+              <path class="route-path" d="M128,308 C154,262 182,232 214,196" stroke="#266A56" stroke-width="2.8" stroke-dasharray="6 4"/>
+              <rect x="278" y="284" width="114" height="21" rx="10" fill="#EAF4F0" stroke="#BDE0D3"/>
+              <text x="335" y="298" text-anchor="middle" font-size="10" font-weight="700" fill="#266A56">🚗 5-8km · 12分</text>
+              <rect x="146" y="338" width="108" height="21" rx="10" fill="#EAF4F0" stroke="#BDE0D3"/>
+              <text x="200" y="352" text-anchor="middle" font-size="10" font-weight="700" fill="#266A56">🚗 10-13km · 18分</text>
+              <rect x="104" y="242" width="102" height="20" rx="10" fill="#EAF4F0" stroke="#BDE0D3"/>
+              <text x="155" y="255" text-anchor="middle" font-size="9.5" font-weight="700" fill="#266A56">🚗 8-10km · 15分</text>
+            </g>
+
+            <!-- D4 Riyue Bay -->
+            <g class="route-group" data-group="d4">
+              <path class="route-path" d="M214,196 C202,282 204,358 232,426" stroke="#E89B3C" stroke-width="3.5"/>
+              <rect x="88" y="388" width="116" height="21" rx="10" fill="#FDF5E6" stroke="#F0D6A8"/>
+              <text x="146" y="402" text-anchor="middle" font-size="10" font-weight="700" fill="#A66511">🚗 18-22km · 25分</text>
+            </g>
+
+            <!-- NODES -->
+            <g transform="translate(250, 40)">
+              <circle r="8" fill="#DF664B" stroke="#fff" stroke-width="2.5"/>
+              <text x="13" y="4" font-size="11.5" font-weight="800" fill="#1B2730">✈️ 博鳌机场</text>
+            </g>
+            <g transform="translate(168, 66)">
+              <circle r="6" fill="#8B2E2E" stroke="#fff" stroke-width="2"/>
+              <text x="-11" y="4" text-anchor="end" font-size="11" font-weight="700" fill="#8B2E2E">🚄 博鳌站</text>
+            </g>
+            <!-- Wanfu Jiayuan -->
+            <g transform="translate(94, 112)">
+              <circle r="8.5" fill="#266A56" stroke="#FFE3B3" stroke-width="2.5"/>
+              <text x="0" y="-13" text-anchor="middle" font-size="11" font-weight="800" fill="#266A56">🌿 万宁市万福家园</text>
+              <text x="0" y="20" text-anchor="middle" font-size="9.5" fill="#466070">郑州朋友1.3旅居</text>
+            </g>
+            <!-- Wanning Station -->
+            <g transform="translate(132, 140)">
+              <circle r="6.5" fill="#8B2E2E" stroke="#fff" stroke-width="2"/>
+              <text x="11" y="4" font-size="10.5" font-weight="800" fill="#8B2E2E">🚄 万宁站</text>
+              <text x="11" y="16" font-size="9" fill="#6B7B88">距万福家园10分</text>
+            </g>
+            <!-- Homestay -->
+            <g transform="translate(214, 196)">
+              <circle r="10" fill="#0B4F6C" stroke="#FFE3B3" stroke-width="2.5"/>
+              <text x="0" y="4" text-anchor="middle" font-size="10" fill="#fff">🏡</text>
+              <rect x="-32" y="-32" width="96" height="20" rx="7" fill="#0B4F6C"/>
+              <text x="16" y="-18" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">星墅(2人)</text>
+            </g>
+            <!-- Sheraton + Lighthouse -->
+            <g transform="translate(328, 218)">
+              <circle r="10" fill="#DF664B" stroke="#FFE3B3" stroke-width="2.5"/>
+              <text x="0" y="4" text-anchor="middle" font-size="10" fill="#fff">🏨</text>
+              <rect x="-24" y="14" width="118" height="21" rx="7" fill="#DF664B"/>
+              <text x="35" y="28" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">喜来登(一家三口)</text>
+              <text x="14" y="-10" font-size="10" font-weight="700" fill="#0B4F6C">🏮灯塔/沙滩烟花</text>
+            </g>
+            <!-- Shimei -->
+            <g transform="translate(264, 322)">
+              <circle r="8" fill="#266A56" stroke="#fff" stroke-width="2.5"/>
+              <text x="12" y="-1" font-size="11.5" font-weight="800" fill="#266A56">📚 石梅湾</text>
+              <text x="12" y="12" font-size="9.5" fill="#466070">冷水澡 / 九里书屋</text>
+            </g>
+            <!-- Xinglong -->
+            <g transform="translate(128, 308)">
+              <circle r="8" fill="#266A56" stroke="#fff" stroke-width="2.5"/>
+              <text x="-12" y="-1" text-anchor="end" font-size="11.5" font-weight="800" fill="#266A56">🥖 兴隆镇</text>
+              <text x="-12" y="12" text-anchor="end" font-size="9.5" fill="#466070">南洋美食扫街</text>
+            </g>
+            <!-- Riyue -->
+            <g transform="translate(232, 426)">
+              <circle r="8.5" fill="#E89B3C" stroke="#fff" stroke-width="2.5"/>
+              <text x="14" y="-1" font-size="11.5" font-weight="800" fill="#A66511">🏄 日月湾</text>
+              <text x="14" y="12" font-size="9.5" fill="#466070">马丁小巷 / 雷公马</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Distance Matrix -->
+      <div class="matrix-card">
+        <div class="matrix-tabs" id="matrixTabs">
+          <button class="pill-btn active" data-cat="local">🏖️ 神州半岛与周边</button>
+          <button class="pill-btn" data-cat="bay">🚗 石梅湾 / 兴隆 / 日月湾</button>
+          <button class="pill-btn" data-cat="hub">✈️ 机场 / 动车 / 旅居</button>
+        </div>
+        <div class="matrix-list" id="matrixList"></div>
+        <div style="margin-top:auto;padding-top:14px;">
+          <div style="padding:12px 14px;border-radius:12px;background:var(--sand-bg);border:1px solid var(--border-warm);font-size:12.5px;color:var(--ink-muted);">
+            <strong>💡 两家汇合说明：</strong>两处住宿相距 5–7 km（10–15 分钟）。Day 2 在神州半岛沙滩汇合；Day 3 / Day 4 跨湾时两家各自打车或开车同步出发，直接约在当天首站碰头即可。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: DAILY ITINERARY ===== -->
+  <section id="itinerary">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">04 · DAY-BY-DAY TIMELINE</div>
+        <h2 class="sec-title">五日详细时间轴（4大1小双酒店版）</h2>
+      </div>
+      <span class="sec-desc">兼顾大人松弛玩海、小朋友作息与 1.3 旅居分流</span>
+    </div>
+
+    <div class="day-controls">
+      <div class="day-tabs" id="dayTabs">
+        <button class="day-tab active" data-day="1">
+          <div class="dt-num">DAY 1 · 12.30 周三</div>
+          <div class="dt-name">分批抵达・休整</div>
+        </button>
+        <button class="day-tab" data-day="2">
+          <div class="dt-num">DAY 2 · 12.31 周四</div>
+          <div class="dt-name">牧场灯塔 + 跨年</div>
+        </button>
+        <button class="day-tab" data-day="3">
+          <div class="dt-num">DAY 3 · 1.1 周五</div>
+          <div class="dt-name">石梅湾 + 兴隆</div>
+        </button>
+        <button class="day-tab" data-day="4">
+          <div class="dt-num">DAY 4 · 1.2 周六</div>
+          <div class="dt-name">日月湾错峰玩海</div>
+        </button>
+        <button class="day-tab" data-day="5">
+          <div class="dt-num">DAY 5 · 1.3 周日</div>
+          <div class="dt-name">旅居迁入 + 返程</div>
+        </button>
+      </div>
+    </div>
+
+    <div id="daysContainer">
+
+      <!-- DAY 1 -->
+      <div class="day-panel active" data-day="1">
+        <div class="day-banner d1-bg" data-img="./images/day1-pasture.jpg" data-cap="Day 1 · 分批抵达神州半岛安顿休整">
+          <div>
+            <div class="db-date">DAY 1 · 2026.12.30 周三</div>
+            <div class="db-title">分批抵达・轻松休整安顿</div>
+            <div class="db-strategy">把桥海牧场和灯塔留到明天全员一起打卡！郑州朋友下午先泳池放空、海边散步吃面买水果；杭州伙伴晚间落地后各自坐提前约好的普通网约车回酒店早睡。</div>
+          </div>
+          <div class="db-route-chip">✈️ 博鳌 → 🏡 星墅 / 🏨 喜来登</div>
+        </div>
+
+        <div class="split-tracks">
+          <div class="track-box">
+            <div class="track-head">
+              <div class="track-title">🌿 郑州朋友先遣线</div>
+              <span class="tag tag-palm">14:10 落地博鳌</span>
+            </div>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-top">
+                  <span class="tl-time">14:35 – 16:00</span>
+                  <span class="transit-pill car">🚗 提前约专车 · 50–55km · 50–60分</span>
+                </div>
+                <div class="tl-title">博鳌机场 → 夏至半岛・星墅</div>
+                <div class="tl-body">办理入住、领<strong>电瓶车</strong>，在泳池边彻底放空歇脚适应海岛温度。</div>
+              </div>
+              <div class="tl-item highlight">
+                <div class="tl-dot"></div>
+                <div class="tl-top">
+                  <span class="tl-time">16:30 – 19:30</span>
+                  <span class="transit-pill">🛵 电瓶车轻松晃悠 · 5–6km · 10–15分</span>
+                </div>
+                <div class="tl-title">海边散步吹风 → 打卡「江湖见面重庆面馆」+ 阿亮水果店</div>
+                <div class="tl-body">去海边随便散步吹海风，打卡被很多人称作<strong>“岛上唯一好吃的店”的江湖见面重庆面馆</strong>（或吃碗平价<strong>岛味轩酸粉</strong>），顺路去<strong>阿亮水果店</strong>买点新鲜芒果/莲雾/释迦，骑车回星墅冲澡休息等同伴。</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="track-box">
+            <div class="track-head">
+              <div class="track-title">✈️ 杭州朋友 &amp; 杭州一家三口抵达线</div>
+              <span class="tag tag-ocean">21:00 落地博鳌</span>
+            </div>
+            <div class="timeline">
+              <div class="tl-item highlight">
+                <div class="tl-dot"></div>
+                <div class="tl-top">
+                  <span class="tl-time">21:20 – 22:15</span>
+                  <span class="transit-pill car">🚗 提前约普通网约车 · 50–55km · 50–60分</span>
+                </div>
+                <div class="tl-title">杭州朋友 → 夏至半岛・星墅</div>
+                <div class="tl-body">与郑州朋友顺利汇合，简单夜宵后早睡。<strong>夜间航班务必提前约车，切勿落地临时叫！</strong></div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-top">
+                  <span class="tl-time">21:20 – 22:25</span>
+                  <span class="transit-pill car">🚗 提前约普通网约车 · 55–60km · 55–65分</span>
+                </div>
+                <div class="tl-title">杭州一家三口 → 神州半岛喜来登度假酒店</div>
+                <div class="tl-body">直接办理入住带小朋友早点洗漱休息，明天就在酒店沙滩主场玩！</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 2 -->
+      <div class="day-panel" data-day="2">
+        <div class="day-banner nye" data-img="./images/day2-fireworks.jpg" data-cap="Day 2 · 12.31 桥海牧场 + 灯塔跨年日落 + 零点烟花">
+          <div>
+            <div class="db-date">DAY 2 · 2026.12.31 周四 · 跨年夜</div>
+            <div class="db-title">桥海牧场 + 灯塔告别日落 + 神州半岛沙滩跨年</div>
+            <div class="db-strategy">全员一个景点都不落！上午逛桥海牧场与神州半岛沙滩，下午各自回房午休（娃必须睡午觉），傍晚全员一起去神州半岛灯塔看 2026 年最后一场日落，再吃跨年晚餐看零点烟花！</div>
+          </div>
+          <div class="db-route-chip">🐄 桥海牧场 → 🏖️ 沙滩 → 🏮 灯塔日落 → 🎆 烟花</div>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">09:30 – 12:30</span>
+              <span class="transit-pill">🛵 星墅→桥海 3km(6分) → 沙滩 8分 ｜ 喜来登步行即达沙滩</span>
+            </div>
+            <div class="tl-title">上午：桥海牧场草甸 → 5 人神州半岛沙滩汇合</div>
+            <div class="tl-body">吃过早餐后，星墅 2 人先骑车 6 分钟顺路打卡<strong>桥海牧场</strong>（上午草甸光线清新、水牛白鹭好拍，一家三口有兴趣也可同去或直接沙滩碰头）；随后 5 人在神州半岛沙滩汇合，小朋友挖沙泳池放电、大人海边散步或体验<strong>桨板</strong>。</div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">12:30 – 16:15</span>
+              <span class="transit-pill">🛵 半岛午饭(5–8分) → 各自回房午休(10–15分)</span>
+            </div>
+            <div class="tl-title">半岛午饭 + 各自回酒店午休充电（带娃必做！）</div>
+            <div class="tl-body">中午首选口碑爆棚的<strong>江湖见面重庆面馆</strong>（岛上公认最好吃，可点清汤面给娃），也可搭配<strong>岛味轩酸粉</strong>；<strong>14:00–16:15 务必回房睡午觉</strong>，醒来全员换好<strong>防风厚外套 + 平底鞋</strong>、充满充电宝再出发。</div>
+          </div>
+
+          <div class="tl-item highlight">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">16:30 – 19:45</span>
+              <span class="transit-pill">🏮 全员灯塔看跨年日落 · 🛵 10–15分 / 🚗 5–10分</span>
+            </div>
+            <div class="tl-title">🏮 16:30 神州半岛灯塔看 2026 最后一场日落 → 5 人跨年聚餐</div>
+            <div class="tl-body">傍晚大家一起去<strong>神州半岛灯塔</strong>看 18:00 橘子海日落（超有跨年仪式感！），随后按口味挑一家 5 人大桌（17:30–18:00 错峰开吃）：</div>
+            <div class="nye-grid">
+              <div class="nye-opt">
+                <div class="nye-opt-head">
+                  <span class="nye-opt-name">🍲 十八鲜生海鲜火锅</span>
+                  <span class="nye-opt-tag kid">👶 本地人推荐 · 暖胃</span>
+                </div>
+                <div class="nye-opt-desc">神州半岛灯塔/商业街一带，本地人认可的海鲜火锅（拒绝景区广告店！），吹跨年海风前吃顿热乎鲜锅，清淡海鲜小朋友也能吃。</div>
+              </div>
+              <div class="nye-opt">
+                <div class="nye-opt-head">
+                  <span class="nye-opt-name">🦐 破店虾烤 / 久九红佬友烧烤 / 小三烧烤</span>
+                  <span class="nye-opt-tag">本地烧烤宵夜</span>
+                </div>
+                <div class="nye-opt-desc">破店虾烤在阿拉莫纳小镇营业到 01:30（黑胡椒焗罗氏虾、烤生蚝）；久九红佬友烧烤、小三烧烤主打地道烟火气，跨年正餐或看完烟花撸串都绝配！</div>
+              </div>
+              <div class="nye-opt">
+                <div class="nye-opt-head">
+                  <span class="nye-opt-name">🔥 栖野牧场烤鸡店 / 🌴 岛上椰林</span>
+                  <span class="nye-opt-tag kid">👶 亲子友好正餐</span>
+                </div>
+                <div class="nye-opt-desc">栖野牧场烤鸡皮脆肉嫩（提前订 5 人桌留鸡）；想吃海南特色菜也可以导航看看本地人推荐的<strong>岛上椰林</strong>。</div>
+              </div>
+              <div class="nye-opt">
+                <div class="nye-opt-head">
+                  <span class="nye-opt-name">🌅 科罗娜日落吧 / MOJO</span>
+                  <span class="nye-opt-tag alt">17:00 日落微醺</span>
+                </div>
+                <div class="nye-opt-desc">科罗娜就在<strong>神州半岛沙滩旁（喜来登门口）</strong>，拍橘子海超绝；嫌人多噪杂可去更松弛安静的 <strong>MOJO 精酿咖啡吧</strong>。</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tl-item highlight">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">20:00 – 00:40</span>
+              <span class="transit-pill walk">🚶 喜来登步行 2 分 / 🛵 星墅电瓶车 10–15 分</span>
+            </div>
+            <div class="tl-title">🎆 跨年主会场：神州半岛沙滩 / 草坪看乐队 + 零点烟花</div>
+            <div class="tl-body">在神州半岛沙滩 / 草坪听乐队倒计时！<strong>亲子友好</strong>：孩子若熬不到零点，父母可随时带回喜来登房间睡觉或阳台看烟花；大人继续守 00:00 烟花，散场稍等 10 分钟后星墅 2 人骑小电驴丝滑回民宿！</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 3 -->
+      <div class="day-panel" data-day="3">
+        <div class="day-banner palm" data-img="./images/day3-shimei.jpg" data-cap="Day 3 · 1.1 石梅湾吊床咖啡、九里书屋与兴隆南洋美食">
+          <div>
+            <div class="db-date">DAY 3 · 2027.01.01 周五 · 元旦</div>
+            <div class="db-title">石梅湾慢躺挖沙 + 兴隆错峰美食扫街</div>
+            <div class="db-strategy">上午在石梅湾喝咖啡、挖沙、逛九里书屋；下午 14:30 错峰进兴隆吃南洋美食和海南鸡饭，避开元旦正餐排队高峰。</div>
+          </div>
+          <div class="db-route-chip">两酒店 → 石梅湾 →(18分) 兴隆 → 返程</div>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">10:15 – 10:45</span>
+              <span class="transit-pill car">🚗 喜来登出发 12–16km(20–25分) ｜ 星墅出发 5–8km(10–15分)</span>
+            </div>
+            <div class="tl-title">两家同步出发 → 石梅湾冷水澡休闲中心汇合</div>
+            <div class="tl-body">喜来登一家三口 <strong>10:15</strong> 出发、星墅 2 人 <strong>10:30</strong> 出发，<strong>10:45</strong> 直接在石梅湾冷水澡休闲中心碰头！</div>
+          </div>
+
+          <div class="tl-item highlight">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">11:00 – 14:00</span>
+              <span class="transit-pill walk">🚶 沙滩步行 1.2–1.8km(20分) 或 🚗 短途车 5分</span>
+            </div>
+            <div class="tl-title">石梅湾慢躺三连：冷水澡休闲中心 + 凤凰九里书屋 + 青皮林</div>
+            <div class="tl-body">在<strong>冷水澡休闲中心</strong>大人喝特调咖啡躺吊床，小朋友在门口沙地挖沙；随后去<strong>凤凰九里书屋</strong>前台拿卡片一起写新年留言，出门就是青皮林与细腻沙滩。</div>
+            <div class="tl-tip">👶 带娃提示：元旦溪水太凉，低优先级 Sunny 溯溪直接跳过，把精力留给海滩和下午兴隆美食！</div>
+          </div>
+
+          <div class="tl-item highlight">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">14:05 – 16:15</span>
+              <span class="transit-pill car">🚗 石梅湾→兴隆 · 10–13km · 15–20分（镇内步行5–15分）</span>
+            </div>
+            <div class="tl-title">🥖 14:30–16:15 兴隆黄金错峰扫街 + 打包（美食主战场！）</div>
+            <div class="tl-body"><strong>本地人实话：神州半岛上没有特别惊艳的餐厅，万宁真正好吃的都在兴隆！</strong>这天错峰放心多吃多打包：<strong>强哥海南鸡饭</strong>（清淡鸡油饭小朋友超爱）、<strong>美珍叉烧法棍</strong>（现吃+打包）、<strong>棉兰南洋菜</strong>、<strong>兴隆南洋风味</strong>（斑兰七层糕/咖喱鱼丸/清补凉）、<strong>归侨老爸茶 / 旺角菠萝包</strong> + 冰炭烧兴隆咖啡！</div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">16:30 – 16:55</span>
+              <span class="transit-pill car">🚗 兴隆→星墅 8–10km(15–20分) ｜ 兴隆→喜来登 15–18km(25–30分)</span>
+            </div>
+            <div class="tl-title">晚高峰前返程回各自酒店 · 吃打包美食早休</div>
+            <div class="tl-body">趁天黑和晚高峰前撤离兴隆，各自回酒店轻松解决打包的法棍糕点早休息。</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 4 -->
+      <div class="day-panel" data-day="4">
+        <div class="day-banner surf" data-img="./images/day4-riyue.jpg" data-cap="Day 4 · 1.2 日月湾椰林公路错峰冲浪与桨板">
+          <div>
+            <div class="db-date">DAY 4 · 2027.01.02 周六</div>
+            <div class="db-title">日月湾错峰轻松一日（分龄玩海 + 顺路收官大餐）</div>
+            <div class="db-strategy">错开跨年夜人潮！午后最暖时段玩冲浪/桨板/旅拍、娃在浅滩挖沙；17:15 撤离避出湾堵车，返程可顺路拐兴隆吃大餐，或回半岛吃海鲜火锅/本地烧烤。</div>
+          </div>
+          <div class="db-route-chip">两酒店 ⇄ 日月湾（20–40分）</div>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">09:45 – 10:30</span>
+              <span class="transit-pill car">🚗 喜来登出发 25–30km(30–40分) ｜ 星墅出发 18–22km(20–30分)</span>
+            </div>
+            <div class="tl-title">两家同步出发 → 日月湾汇合</div>
+            <div class="tl-body">喜来登 <strong>09:45</strong> 出发、星墅 <strong>10:00</strong> 出发，<strong>10:30</strong> 直接在日月湾碰头；带齐泳衣、干衣、浴巾、防风外套、娃的挖沙工具。</div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">10:40 – 13:30</span>
+              <span class="transit-pill walk">🚶 湾内步行 5–15分 / 🚗 短途车 5分</span>
+            </div>
+            <div class="tl-title">椰林公路看海 + 午餐：雷公马 / 兼顾孩子清淡口</div>
+            <div class="tl-body">海边散步看冲浪、去 <strong>HLM・马丁甜心小巷</strong> 确认下午场次；午餐吃 <strong>雷公马</strong>（泰式烤鱼+打抛饭，可嘱咐做份不辣主食），搭配 <strong>沙县小吃（辣椒炒蛋+蒸饺拌面）</strong> 或 <strong>村巴老咖啡</strong>（后安粉/菠萝包）喂饱娃，大人顺手来杯 <strong>Savannah 萨凡纳</strong> 斑斓拿铁。</div>
+          </div>
+
+          <div class="tl-item highlight">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">13:30 – 16:30</span>
+              <span class="transit-pill walk">🏄 HLM・马丁甜心小巷（1月水温 22–25℃）</span>
+            </div>
+            <div class="tl-title">黄金暖阳玩水：桨板 / 冲浪 / 旅拍（分龄安排）</div>
+            <div class="tl-body">下水务必穿 <strong>2mm 长袖防寒湿衣</strong>，上岸立刻擦干披厚外套。</div>
+            <div class="tl-tip">👶 亲子贴士：日月湾海浪偏大，若孩子年纪偏小，父母可轮流体验冲浪/旅拍，另一人带娃在安全沙滩挖沙喝椰子水；若孩子 6 岁+ 且水性好，可问教练体验平稳亲子双人桨板。</div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">17:15 – 20:15</span>
+              <span class="transit-pill car">🚗 日月湾返程 · 至兴隆/星墅 20–30分 ｜ 至喜来登 30–40分</span>
+            </div>
+            <div class="tl-title">17:15 撤离避堵 → 顺路兴隆炫饭 或 回神州半岛吃火锅烧烤</div>
+            <div class="tl-body"><strong>两种收官选择</strong>：① 返程顺路拐进<strong>兴隆</strong>把没吃够的南洋菜/鸡饭再吃一顿（饭后回星墅 15 分、回喜来登 25 分）；② 直接回神州半岛吃本地人推荐的<strong>十八鲜生海鲜火锅 / 破店虾烤 / 久九红佬友烧烤 / 小三烧烤 / 岛上椰林</strong>。</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 5 -->
+      <div class="day-panel" data-day="5">
+        <div class="day-banner chill" data-img="./images/hero-wanning.jpg" data-cap="Day 5 · 1.3 神州半岛海边告别与旅居/返程分流">
+          <div>
+            <div class="db-date">DAY 5 · 2027.01.03 周日 · 旅居迁入 × 返程日</div>
+            <div class="db-title">上午 5 人海边告别 → 郑州朋友赴万福家园旅居 × 杭州伙伴返程</div>
+            <div class="db-strategy">上午一起看海吃告别午饭，全员不赶路！下午郑州朋友悠闲迁入万宁市万福家园；杭州伙伴在喜来登/MOJO 消磨下午，傍晚约普通车（或开租的 5 座车还机场）去博鳌机场，堵车切动车兜底。</div>
+          </div>
+          <div class="db-route-chip">🌿 万福家园(30分) ｜ ✈️ 博鳌机场(55分/动车兜底)</div>
+        </div>
+
+        <div class="timeline" style="margin-bottom:18px;">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-top">
+              <span class="tl-time">09:00 – 13:30</span>
+              <span class="transit-pill car">🚗 星墅→喜来登 · 5–7km · 10–15分</span>
+            </div>
+                <div class="tl-title">退房分放行李 → 5 人海边躺平合影 → 告别午餐（半岛或 15 分去兴隆喝老爸茶！）</div>
+            <div class="tl-body"><strong>行李巧安排</strong>：郑州朋友行李暂存星墅；<strong>杭州朋友退房时把行李直接寄存在喜来登礼宾部</strong>（晚上不用两头跑）。5 人沙滩大合影后，既可就近吃<strong>岛味轩酸粉 / 江湖见面重庆面馆</strong>，也可以花 15 分钟开车去<strong>兴隆喝顿地道归侨老爸茶 / 海南鸡饭</strong>再潇洒分别！</div>
+          </div>
+        </div>
+
+        <div class="split-tracks">
+          <!-- Track A: Zhengzhou Girl to Wanfu Jiayuan -->
+          <div class="track-box">
+            <div class="track-head">
+              <div class="track-title">🌿 郑州朋友 → 万宁市万福家园</div>
+              <span class="tag tag-palm">不返程 · 开启旅居</span>
+            </div>
+            <div class="plan-box live-mode">
+              <strong>🚗 下午悠闲搬家（时间完全自由！）</strong><br>
+              午饭告别后回星墅取上大件行李，打车直达 <strong>万宁市万福家园</strong>（万宁市区望海大道旁）：<br>
+              <div class="step-chain">
+                <span class="sc-node">🏡 夏至半岛・星墅</span>
+                <span class="sc-arrow">→ 🚗 20–25km / 25–35分 →</span>
+                <span class="sc-node">🌿 万福家园</span>
+              </div>
+              <div style="margin-top:10px;font-size:12.5px;color:var(--palm);">
+                <strong>旅居生活提示</strong>：小区东邻东山岭，周边农贸市场、超市、万宁市人民医院齐全，生活超便利；距<strong>万宁高铁站</strong>仅 5–8 km（打车 10–15 分钟），之后去全岛各处玩都很方便！
+              </div>
+            </div>
+          </div>
+
+          <!-- Track B: Hangzhou 4 People Return -->
+          <div class="track-box">
+            <div class="track-head">
+              <div class="track-title">✈️ 杭州朋友 + 一家三口（4人返程）</div>
+              <span class="tag tag-ocean">21:50 博鳌 → 杭州</span>
+            </div>
+            <div style="font-size:13px;color:var(--ink-muted);margin-bottom:12px;">
+              <strong>13:30 – 18:15</strong>：小朋友在喜来登玩耍/小憩，大人可去 <strong>MOJO 咖啡精酿吧</strong> 或海边咖啡馆修图看日落。<strong>务必在 16:30 提前查一次高德 G98 高速路况！</strong>（神州站→博鳌站最晚仅 14:57 K7124 太早，因此动车兜底改坐 <strong>18:16 万宁站→博鳌站</strong>！）
+            </div>
+            <div class="traffic-toggle" id="trafficToggle">
+              <button class="tt-btn active" data-mode="smooth">🟢 高速畅通（普通车直达）</button>
+              <button class="tt-btn jam" data-mode="jam">🔴 高速飘红（万宁站 18:16 动车兜底）</button>
+            </div>
+            <div class="plan-box return-smooth">
+              <strong>🚗 首选直达（18:30–19:00 喜来登出发）</strong><br>
+              16:30 查路况若高速畅通，先退掉万宁站兜底票，看完日落坐提前约好的<strong>普通网约车 / 租的 5 座车</strong>直达博鳌机场（<strong>50–55 km｜50–60 分钟</strong>），20:00 前从容值机。
+            </div>
+            <div class="plan-box jam-mode return-jam" style="display:none;">
+              <strong>🚄 抗堵动车兜底（16:45 喜来登出发，坐 18:16 万宁站→博鳌站）</strong>
+              <div class="step-chain">
+                <span class="sc-node">🏨 喜来登</span>
+                <span class="sc-arrow">→ 🚗 走地方路 25–28km / 35–40分 →</span>
+                <span class="sc-node">🚄 万宁站</span>
+                <span class="sc-arrow">→ 动车 18:16–18:30 / 14分 →</span>
+                <span class="sc-node">🚄 博鳌站</span>
+                <span class="sc-arrow">→ 🚗 12–14km / 10–15分 →</span>
+                <span class="sc-node">✈️ 博鳌机场</span>
+              </div>
+              <div style="margin-top:9px;font-size:12px;color:#8B2E2E;">
+                💡 <strong>顺路彩蛋</strong>：万福家园距万宁站仅 5–8 km（10–15 分钟）！若决定坐 18:16 动车，下午干脆顺路送郑州朋友到万福家园安顿、在市区吃顿早晚饭，17:40 从容去万宁站，18:50 到博鳌机场歇着登机！
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5: FOOD RADAR ===== -->
+  <section id="food">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">05 · LOCAL FOOD &amp; BAR RADAR</div>
+        <h2 class="sec-title">四大片区美食与本地人宝藏清单（避坑广告店）</h2>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;" id="foodFilter">
+        <button class="pill-btn active" data-area="all">全部推荐</button>
+        <button class="pill-btn" data-area="nye">🎆 跨年精选</button>
+        <button class="pill-btn" data-area="kid">👶 亲子友好</button>
+        <button class="pill-btn" data-area="shenzhou">神州半岛</button>
+        <button class="pill-btn" data-area="shimei">石梅湾</button>
+        <button class="pill-btn" data-area="xinglong">兴隆(最推荐)</button>
+        <button class="pill-btn" data-area="riyue">日月湾</button>
+      </div>
+    </div>
+
+    <div class="food-hero" data-img="./images/food-wanning.jpg" data-cap="万宁本地美食合集：重庆小面、越南叉烧法棍、海南鸡饭、斑兰七层糕、兴隆冰咖、炭烤鲜虾与热带芒果">
+      <img src="./images/food-wanning.jpg" alt="万宁美食合集" loading="lazy" />
+      <div class="food-hero-cap">
+        <div>
+          <div class="fhc-title">🍜 从神州半岛重庆小面，到兴隆满桌南洋味</div>
+          <div class="fhc-sub">江湖见面重庆面馆 · 美珍越南法棍 · 强哥海南鸡饭 · 斑兰七层糕 · 破店虾烤 · 兴隆冰咖</div>
+        </div>
+        <span class="tag" style="background:rgba(255,255,255,0.2);color:#fff;border-color:rgba(255,255,255,0.35);">🔍 点击放大</span>
+      </div>
+    </div>
+
+    <div style="margin-bottom:16px;padding:12px 16px;border-radius:14px;background:var(--amber-soft);border:1px solid #F2DFC0;font-size:13px;color:#7A4E0B;">
+      💡 <strong>本地人避坑共识：</strong>神州半岛上好吃的不多，<strong>江湖见面重庆面馆</strong>被很多人称作“岛上唯一好吃的店”，半岛内其余优先选本地实惠烧烤/火锅/水果避开广告店；<strong>万宁真正好吃的大本营在兴隆</strong>，1.1 下午和 1.2 返程顺路放心多吃多打包！
+    </div>
+
+    <div class="food-grid" id="foodGrid">
+      <div class="food-card" data-areas="shenzhou kid">
+        <div>
+          <div class="food-area">🏆 神州半岛 · 岛上口碑天花板</div>
+          <div class="food-name">江湖见面重庆面馆</div>
+          <div class="food-desc">被很多人称作<strong>“神州半岛唯一好吃的店”</strong>！麻辣鲜香超解馋（也能给娃点不辣清汤面），Day1 晚、Day2 午、Day5 告别简餐闭眼冲。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-coral">🏆 岛上必吃</span>
+          <span class="tag tag-palm">👶 可点清汤面</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="shenzhou nye kid">
+        <div>
+          <div class="food-area">🎆 神州半岛 · 本地人推荐</div>
+          <div class="food-name">十八鲜生海鲜火锅</div>
+          <div class="food-desc">位于神州半岛灯塔/商业街一带，本地人推荐的靠谱海鲜火锅，吹跨年海风前吃顿热乎鲜锅超舒服。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-coral">跨年暖胃正餐</span>
+          <span class="tag tag-palm">👶 鲜甜海鲜友好</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="shenzhou nye kid">
+        <div>
+          <div class="food-area">🎆 神州半岛 · 本地烧烤宵夜</div>
+          <div class="food-name">破店虾烤 &amp; 久九红佬友 / 小三烧烤</div>
+          <div class="food-desc">破店虾烤在阿拉莫纳小镇营业至凌晨 01:30（黑胡椒焗罗氏虾、烤生蚝）；久九红佬友烧烤、小三烧烤地道烟火气十足（地图导航实时定位）。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-coral">跨年正餐/宵夜</span>
+          <span class="tag tag-palm">👶 可点不辣烤虾</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="shenzhou kid">
+        <div>
+          <div class="food-area">🌊 神州半岛 · 本地小吃与水果</div>
+          <div class="food-name">岛味轩酸粉 &amp; 阿亮水果店</div>
+          <div class="food-desc">岛味轩酸粉平价地道；阿亮水果店买新鲜热带水果不踩坑，带回酒店吃超爽。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-ocean">本地人口碑</span>
+          <span class="tag tag-palm">买水果必去</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="shenzhou nye kid">
+        <div>
+          <div class="food-area">🎆 神州半岛 · 烤鸡 / 海南菜</div>
+          <div class="food-name">栖野牧场烤鸡店 &amp; 岛上椰林</div>
+          <div class="food-desc">栖野牧场烤鸡皮脆肉嫩（提前订 5 人桌留鸡）；想吃海南特色菜也可按本地人推荐去导航看看岛上椰林。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-coral">烤鸡提前留鸡</span>
+          <span class="tag tag-palm">👶 亲子友好</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="shenzhou nye">
+        <div>
+          <div class="food-area">🎆 神州半岛 · 日落微醺/咖啡</div>
+          <div class="food-name">科罗娜日落吧 &amp; MOJO</div>
+          <div class="food-desc">科罗娜就在神州半岛沙滩旁（拍橘子海天花板）；MOJO 更安静有质感，精酿咖啡极适合 Day5 下午消磨时光。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-amber">17:00 橘子海</span>
+          <span class="tag tag-ocean">MOJO安静松弛</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="shimei kid">
+        <div>
+          <div class="food-area">🌊 石梅湾 · DAY 3 上午</div>
+          <div class="food-name">冷水澡休闲中心 / 九里书屋</div>
+          <div class="food-desc">大人喝特调咖啡躺吊床吹海风，小朋友在门口细软沙地开心挖沙，步行或开车/打车 5 分钟即达书屋。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-palm">大人躺平娃挖沙</span>
+          <span class="tag">松弛满分</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="xinglong kid">
+        <div>
+          <div class="food-area">🌊 兴隆 · DAY 3 错峰</div>
+          <div class="food-name">强哥海南鸡饭 &amp; 美珍法棍</div>
+          <div class="food-desc">强哥鲜嫩鸡肉配鸡油饭小朋友必爱；美珍叉烧法棍外酥里嫩，14:30–16:00 错峰吃并顺手打包带回半岛。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-palm">👶 鸡油饭娃超爱</span>
+          <span class="tag tag-amber">14:30 错峰</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="xinglong kid">
+        <div>
+          <div class="food-area">🌊 兴隆 · DAY 3 错峰</div>
+          <div class="food-name">兴隆南洋风味 &amp; 棉兰</div>
+          <div class="food-desc">斑兰七层糕、咖喱鱼丸、雪山清补凉、归侨印尼菜；下午去避开正餐长队，糕点软糯香甜孩子超喜欢。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-amber">下午去不暴排</span>
+          <span class="tag">南洋风味</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="xinglong kid">
+        <div>
+          <div class="food-area">🌊 兴隆 · 下午茶</div>
+          <div class="food-name">归侨老爸茶 / 旺角菠萝包</div>
+          <div class="food-desc">现烤黄油/芋泥菠萝油配一杯冰炭烧兴隆咖啡，顺路还能备选娘惹侨味馆，外带回酒店当宵夜绝配。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-amber">必喝兴隆冰咖</span>
+          <span class="tag tag-palm">👶 菠萝油友好</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="riyue">
+        <div>
+          <div class="food-area">🌊 日月湾 · DAY 4 午餐</div>
+          <div class="food-name">雷公马</div>
+          <div class="food-desc">招牌泰式烤鱼 + 打抛饭，酸辣开胃超配海岛，建议提前订 5 人位并嘱咐给娃做一份不辣主食。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-coral">提前确认5人座</span>
+          <span class="tag">泰式风味</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="riyue kid">
+        <div>
+          <div class="food-area">🌊 日月湾 · 冲浪村咖啡/烟火气</div>
+          <div class="food-name">Savannah 萨凡纳 / 村巴老咖啡</div>
+          <div class="food-desc">萨凡纳斑斓拿铁拍照出片；田新村旁村巴老咖啡平价地道，后安粉、炒粉、菠萝包喂娃超省心。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-palm">👶 后安粉/菠萝包</span>
+          <span class="tag">田新村周边</span>
+        </div>
+      </div>
+
+      <div class="food-card" data-areas="riyue kid">
+        <div>
+          <div class="food-area">🌊 日月湾 · 宝藏快餐</div>
+          <div class="food-name">沙县辣椒炒蛋 &amp; 清补凉</div>
+          <div class="food-desc">出餐快零踩雷！大人吃辣椒炒蛋，孩子吃蒸饺拌面，冲浪上岸再顺路买碗冰椰奶清补凉或陵水酸粉。</div>
+        </div>
+        <div class="food-foot">
+          <span class="tag tag-palm">玩水补碳水</span>
+          <span class="tag">👶 蒸饺拌面友好</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  🌊 祝 4大1小 2026 → 2027 万宁跨年旅途愉快、烟花璀璨！也祝郑州朋友在万福家园开启超治愈的海南旅居慢生活 🌿
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <img id="lbImg" src="" alt="" />
+  <div class="lightbox-cap" id="lbCap"></div>
+</div>
+
+<script>
+  // ===== 1. CHECKLIST =====
+  const STORAGE_KEY = 'wanning_2026_checklist_v2_family';
+  const checkItems = document.querySelectorAll('.check-item');
+  const progressFill = document.getElementById('progressFill');
+  const progressText = document.getElementById('progressText');
+
+  function loadChecks() {
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+    checkItems.forEach(item => { if (saved[item.dataset.id]) item.classList.add('done'); });
+    updateProgress();
+  }
+  function updateProgress() {
+    const total = checkItems.length;
+    const done = document.querySelectorAll('.check-item.done').length;
+    progressFill.style.width = `${Math.round((done / total) * 100)}%`;
+    progressText.textContent = `已完成 ${done} / ${total}`;
+  }
+  checkItems.forEach(item => {
+    item.addEventListener('click', () => {
+      item.classList.toggle('done');
+      const state = {};
+      checkItems.forEach(el => { state[el.dataset.id] = el.classList.contains('done'); });
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      updateProgress();
+    });
+  });
+  loadChecks();
+
+  // ===== 2. SVG ROUTE FILTER =====
+  const mapBtns = document.querySelectorAll('#mapFilter .pill-btn');
+  const routeGroups = document.querySelectorAll('.route-group');
+  mapBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      mapBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const target = btn.dataset.route;
+      routeGroups.forEach(g => {
+        g.style.opacity = (target === 'all' || g.dataset.group === target) ? '1' : '0.13';
+        g.style.transition = 'opacity 0.25s ease';
+      });
+    });
+  });
+
+  // ===== 3. DISTANCE MATRIX =====
+  const matrixData = {
+    local: [
+      { title: '夏至半岛・星墅 ⇄ 神州半岛喜来登', note: '两处住宿往返；星墅 2 人骑电瓶车或双方打车都很方便', mode: '🛵 电瓶车 / 🚗 打车', nums: '5–7 km · 10–15 分' },
+      { title: '→ 神州半岛沙滩 / 科罗娜 / 跨年主会场', note: '喜来登出门即达，带娃随时回房；星墅骑电瓶车避开跨年夜堵车', mode: '🚶 喜来登1–3分 · 🛵 星墅10–15分', nums: '喜来登 0.2km ｜ 星墅 5–7km' },
+      { title: '→ 神州半岛灯塔 / 阿拉莫纳小镇（十八鲜生/破店虾烤）', note: '半岛核心游玩与宵夜片区，两边前往均在 15 分钟左右', mode: '🚗 / 🛵 自由前往', nums: '喜来登 2–3km(6分) ｜ 星墅 5–7km(12分)' },
+      { title: '→ 桥海牧场 / 栖野牧场烤鸡店', note: '礼纪镇田园片区，烤鸡聚餐提前订 5 人座并留鸡', mode: '🛵 / 🚗', nums: '星墅 3km(8分) ｜ 喜来登 8–10km(15分)' }
+    ],
+    bay: [
+      { title: '→ 石梅湾（冷水澡休闲中心 / 九里书屋）', note: '两家同步出发在冷水澡汇合；冷水澡至九里书屋沿沙滩步行 15–25 分', mode: '🚗 租5座车 / 网约车', nums: '星墅 5–8km(12分) ｜ 喜来登 12–16km(22分)' },
+      { title: '石梅湾 → 兴隆镇美食街区', note: '14:30 错峰进镇吃南洋美食，镇内各店相距 0.3–1.5km（步行 5–15 分）', mode: '🚗 租5座车 / 网约车', nums: '10–13 km · 15–20 分' },
+      { title: '兴隆镇 → 返程回各自酒店', note: '16:30 晚高峰前撤离，返程顺畅不堵车', mode: '🚗 租5座车 / 网约车', nums: '回星墅 8–10km(15分) ｜ 回喜来登 15–18km(25分)' },
+      { title: '→ 日月湾（马丁小巷 / 雷公马 / 田新村）', note: '17:15 准时撤离避开出湾晚高峰，返程可顺路拐兴隆吃收官大餐', mode: '🚗 租5座车 / 网约车', nums: '星墅 18–22km(25分) ｜ 喜来登 25–30km(35分)' }
+    ],
+    hub: [
+      { title: '博鳌机场 ⇄ 两处住宿', note: '提前预约普通网约车即可，12.30 晚 21:00 落地切勿临时叫车', mode: '🚗 提前约普通网约车', nums: '星墅 50–55km(55分) ｜ 喜来登 55–60km(60分)' },
+      { title: '星墅 → 万宁市万福家园', note: '1.3 郑州朋友搬去万宁市区旅居（望海大道旁，距万宁站 10–15 分）', mode: '🚗 打车/网约车', nums: '20–25 km · 25–30 分' },
+      { title: '两处住宿 → 万宁高铁站', note: '神州站→博鳌站最晚仅 14:57(K7124) 太早！堵车兜底改去万宁站（走地方路避高速）', mode: '🚗 普通网约车', nums: '星墅 22–25km(30分) ｜ 喜来登 25–28km(35分)' },
+      { title: '万宁站 → 博鳌站 → 博鳌机场', note: '适配晚班机车次：18:16–18:30（14 分）；出博鳌站打车 12–14km(10–15分)到机场', mode: '🚄 18:16 动车 + 🚗', nums: '动车 14 分 + 打车 12 分' }
+    ]
+  };
+  const matrixList = document.getElementById('matrixList');
+  const matrixTabs = document.querySelectorAll('#matrixTabs .pill-btn');
+
+  function renderMatrix(cat) {
+    matrixList.innerHTML = matrixData[cat].map(r => `
+      <div class="route-row">
+        <div>
+          <div class="rr-title">${r.title}</div>
+          <div class="rr-note">${r.note}</div>
+        </div>
+        <div class="rr-meta">
+          <span class="rr-mode">${r.mode}</span>
+          <span class="rr-nums">${r.nums}</span>
+        </div>
+      </div>
+    `).join('');
+  }
+  matrixTabs.forEach(btn => {
+    btn.addEventListener('click', () => {
+      matrixTabs.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderMatrix(btn.dataset.cat);
+    });
+  });
+  renderMatrix('local');
+
+  // ===== 4. DAY TABS & SHOW ALL =====
+  const dayTabs = document.querySelectorAll('.day-tab');
+  const dayPanels = document.querySelectorAll('.day-panel');
+  const daysContainer = document.getElementById('daysContainer');
+  const toggleAllBtn = document.getElementById('toggleAllDaysBtn');
+
+  dayTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      daysContainer.classList.remove('show-all-days');
+      toggleAllBtn.textContent = '📋 展开全部天数';
+      dayTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      dayPanels.forEach(p => p.classList.toggle('active', p.dataset.day === tab.dataset.day));
+    });
+  });
+  toggleAllBtn.addEventListener('click', () => {
+    const expanded = daysContainer.classList.toggle('show-all-days');
+    toggleAllBtn.textContent = expanded ? '📑 切回单日视图' : '📋 展开全部天数';
+    if (expanded) document.getElementById('itinerary').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  // ===== 5. DAY 5 TRAFFIC TOGGLE =====
+  const ttBtns = document.querySelectorAll('#trafficToggle .tt-btn');
+  ttBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      ttBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const isJam = btn.dataset.mode === 'jam';
+      document.querySelectorAll('.return-smooth').forEach(el => el.style.display = isJam ? 'none' : 'block');
+      document.querySelectorAll('.return-jam').forEach(el => el.style.display = isJam ? 'block' : 'none');
+    });
+  });
+
+  // ===== 6. FOOD FILTER =====
+  const foodBtns = document.querySelectorAll('#foodFilter .pill-btn');
+  const foodCards = document.querySelectorAll('#foodGrid .food-card');
+  foodBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      foodBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const area = btn.dataset.area;
+      foodCards.forEach(c => {
+        const areas = (c.dataset.areas || '').split(' ');
+        c.style.display = (area === 'all' || areas.includes(area)) ? 'flex' : 'none';
+      });
+    });
+  });
+
+  // ===== 7. STICKY NAV ACTIVE =====
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const sections = ['overview', 'checklist', 'transport', 'itinerary', 'food'].map(id => document.getElementById(id));
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY + 130;
+    let current = 'overview';
+    sections.forEach(sec => { if (sec && sec.offsetTop <= y) current = sec.id; });
+    navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+  }, { passive: true });
+
+  // ===== 8. LIGHTBOX =====
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  document.querySelectorAll('[data-img]').forEach(el => {
+    el.addEventListener('click', () => {
+      lbImg.src = el.dataset.img;
+      lbCap.textContent = el.dataset.cap || '';
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+</script>
+</body>
+</html>

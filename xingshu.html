@@ -171,6 +171,25 @@
   .cb-l { font-size: 11.5px; color: var(--ink-muted); }
   .cb-v { font-size: 16px; font-weight: 800; color: var(--pine); margin-top: 2px; }
 
+  /* Cartoon Map */
+  .cartoon-map-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: var(--r-lg); padding: 14px; box-shadow: var(--shadow-md);
+    margin-bottom: 16px;
+  }
+  .cartoon-map-frame {
+    position: relative; border-radius: 15px; overflow: hidden; cursor: zoom-in; background: #F6EFE2;
+  }
+  .cartoon-map-frame img { width: 100%; height: auto; display: block; transition: transform 0.4s ease; }
+  .cartoon-map-frame:hover img { transform: scale(1.015); }
+  .cartoon-map-zoom {
+    position: absolute; right: 14px; bottom: 14px;
+    background: rgba(20, 48, 46, 0.76); backdrop-filter: blur(8px);
+    color: #fff; font-size: 12px; font-weight: 600;
+    padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25);
+  }
+  .cartoon-map-legend { padding: 11px 6px 2px; font-size: 12.5px; color: var(--ink-muted); }
+
   /* Radius Pills */
   .radius-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
   .rad-card {
@@ -522,10 +541,20 @@
   <section id="radius">
     <div class="sec-head">
       <div>
-        <div class="sec-kicker">02 · DISTANCE FROM OUR HOMESTAY</div>
-        <h2 class="sec-title">从「夏至半岛・星墅」出发速查卡</h2>
+        <div class="sec-kicker">02 · CARTOON MAP &amp; DISTANCE</div>
+        <h2 class="sec-title">手绘卡通漫游地图 &amp; 从星墅出发速查</h2>
       </div>
-      <span class="sec-desc">所有距离与用时均以星墅为起点</span>
+      <span class="sec-desc">点击地图可全屏放大 · 下方距离与用时均以星墅为起点</span>
+    </div>
+
+    <div class="cartoon-map-card">
+      <div class="cartoon-map-frame" data-img="./images/cartoon-map.jpg" data-cap="万宁五日漫游手绘卡通地图">
+        <img src="./images/cartoon-map.jpg" alt="万宁五日漫游卡通手绘地图" loading="lazy" />
+        <span class="cartoon-map-zoom">🔍 点击全屏放大查看</span>
+      </div>
+      <div class="cartoon-map-legend">
+        🗺️ <strong>五日路线总览：</strong>Day1 抵达星墅休整 → Day2 桥海牧场・神州灯塔・沙滩烟花 → Day3 石梅湾・兴隆美食 → Day4 日月湾玩海 → Day5 万福家园旅居 / 万宁站・博鳌机场
+      </div>
     </div>
 
     <div class="radius-grid">

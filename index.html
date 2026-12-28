@@ -211,6 +211,38 @@
   .check-item.done .check-title { text-decoration: line-through; color: var(--palm); }
   .check-desc { font-size: 12.5px; color: var(--ink-muted); margin-top: 2px; }
 
+  .cartoon-map-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-warm);
+    border-radius: var(--radius-lg);
+    padding: 14px;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 18px;
+  }
+  .cartoon-map-frame {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: zoom-in;
+    background: #F6EFE2;
+  }
+  .cartoon-map-frame img {
+    width: 100%; height: auto; display: block;
+    transition: transform 0.4s ease;
+  }
+  .cartoon-map-frame:hover img { transform: scale(1.015); }
+  .cartoon-map-zoom {
+    position: absolute; right: 14px; bottom: 14px;
+    background: rgba(15, 36, 48, 0.72); backdrop-filter: blur(8px);
+    color: #fff; font-size: 12px; font-weight: 600;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.25);
+  }
+  .cartoon-map-legend {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center;
+    padding: 12px 6px 2px; font-size: 12.5px; color: var(--ink-muted);
+  }
+
   /* ===== MAP & TRANSPORT ===== */
   .map-layout { display: grid; grid-template-columns: 1.05fr 1.25fr; gap: 18px; align-items: stretch; }
   .map-card {
@@ -680,10 +712,21 @@
   <section id="transport">
     <div class="sec-head">
       <div>
-        <div class="sec-kicker">03 · COASTAL MAP &amp; TRANSIT MATRIX</div>
-        <h2 class="sec-title">万宁双酒店空间动线与点对点距离用时</h2>
+        <div class="sec-kicker">03 · CARTOON MAP &amp; TRANSIT MATRIX</div>
+        <h2 class="sec-title">手绘卡通漫游地图 &amp; 点对点距离用时</h2>
       </div>
-      <span class="sec-desc">已加入「喜来登度假酒店」与「万宁市万福家园（旅居）」节点</span>
+      <span class="sec-desc">点击手绘地图可全屏放大，下方附交互动线与双酒店精准车程</span>
+    </div>
+
+    <!-- Cartoon Illustrated Map -->
+    <div class="cartoon-map-card">
+      <div class="cartoon-map-frame" data-img="./images/cartoon-map.jpg" data-cap="万宁五日漫游手绘卡通地图（北起博鳌机场/万福家园，南至石梅湾/兴隆/日月湾）">
+        <img src="./images/cartoon-map.jpg" alt="万宁五日漫游卡通手绘地图" loading="lazy" />
+        <span class="cartoon-map-zoom">🔍 点击全屏放大查看</span>
+      </div>
+      <div class="cartoon-map-legend">
+        <span>🗺️ <strong>五日空间一览：</strong>Day1 抵达休整 → Day2 桥海牧场・神州灯塔・沙滩跨年 → Day3 石梅湾・兴隆美食 → Day4 日月湾冲浪 → Day5 万福家园旅居 / 万宁站・博鳌机场</span>
+      </div>
     </div>
 
     <div class="map-layout">
